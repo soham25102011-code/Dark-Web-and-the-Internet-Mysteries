@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hidden Wiki</title>
+
+<style>
+.logo {
+    font-size: 64px;
+    font-weight: bold;
+    color: #00ff00; /* neon green */
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow:
+        0 0 5px #00ff00,
+        0 0 10px #00ff00,
+        0 0 20px #00ff00,
+        0 0 40px #00ff00,
+        0 0 80px #00ff00; /* glowing effect */
+    animation: flicker 2s infinite;
+    font-family: 'Orbitron', sans-serif; /* futuristic cyber font */
+}
+
+/* Flickering neon effect */
+@keyframes flicker {
+    0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+        opacity: 1;
+    }
+    20%, 22%, 24%, 55% {
+        opacity: 0.6;
+    }
+}
+/* DARKTRACE LOGO STYLING */
+.logo-container {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.logo-img {
+    height: 80px; /* adjust as needed */
+    display: inline-block;
+}
+body {
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    background: black;
+    color: #00ffcc;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085") no-repeat center/cover;
+    opacity: 0.1;
+    z-index: -1;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    line-height: 1.8;
+}
+
+h1, h2 {
+    text-shadow: 0 0 15px #00ffcc;
+}
+
+img {
+    width: 100%;
+    margin: 20px 0;
+    border: 1px solid #00ffcc;
+}
+
+a {
+    color: #00ffcc;
+}
+</style>
+</head>
+
+<body>
+<center><div class="logo">DarkTrace</div></center>
+<!-- DARKTRACE LOGO -->
+
+<div class="container">
+
+<h1>🔐 Hidden Wiki</h1>
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+
+<p>
+The Hidden Wiki is often described as a directory of links within the dark web.
+It acts as a starting point for users navigating anonymous networks like Tor.
+</p>
+
+<h2>What It Does</h2>
+
+<p>
+Unlike normal search engines, dark web content is not indexed in the same way.
+The Hidden Wiki provides categorized links to various services and websites.
+</p>
+
+<h2>Types of Links</h2>
+
+<p>
+It includes:
+</p>
+
+<ul>
+<li>Forums and discussion boards</li>
+<li>Anonymous email services</li>
+<li>Privacy-focused tools</li>
+</ul>
+
+<h2>The Risk</h2>
+
+<p>
+While some content is harmless, other links may lead to dangerous or illegal areas.
+Because of this, the Hidden Wiki is often viewed as both useful and risky.
+</p>
+
+<h2>Symbol of the Dark Web</h2>
+
+<p>
+Over time, the Hidden Wiki has become a symbol of the dark web itself—
+representing both freedom of information and the dangers of anonymity.
+</p>
+
+<br>
+<a href="new.html">← Back to Home</a>
+
+</div>
+
+</body>
+</html>

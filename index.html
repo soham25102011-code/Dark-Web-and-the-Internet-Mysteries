@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dark Mysteries of the Internet</title>
+
+<style>
+.logo {
+    font-size: 64px;
+    font-weight: bold;
+    color: #00ff00; /* neon green */
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow:
+        0 0 5px #00ff00,
+        0 0 10px #00ff00,
+        0 0 20px #00ff00,
+        0 0 40px #00ff00,
+        0 0 80px #00ff00; /* glowing effect */
+    animation: flicker 2s infinite;
+    font-family: 'Orbitron', sans-serif; /* futuristic cyber font */
+}
+
+/* Flickering neon effect */
+@keyframes flicker {
+    0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+        opacity: 1;
+    }
+    20%, 22%, 24%, 55% {
+        opacity: 0.6;
+    }
+}
+/* DARKTRACE LOGO STYLING */
+.logo-container {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.logo-img {
+    height: 80px; /* adjust as needed */
+    display: inline-block;
+}
+/* GLOBAL STYLING */
+body {
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    background: #000;
+    color: #00ffcc;
+}
+
+a {
+    text-decoration: none;
+    color: #00ffcc;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 0 15px #00ffcc;
+    margin: 10px 0;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(120deg, #000000, #001f1f);
+    border-bottom: 1px solid #00ffcc;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+/* GRID CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: rgba(0,0,0,0.8);
+    border: 1px solid #00ffcc;
+    padding: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 1px solid #00ffcc;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00ffcc;
+}
+
+/* TEASER TEXT */
+.card p {
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+/* SECTION HEADINGS */
+.section-title {
+    text-align: center;
+    padding: 20px;
+    font-size: 2em;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #00ffcc;
+    background: #000;
+}
+
+/* FADE IN */
+body {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+<center><div class="logo">DarkTrace</div></center>
+<!-- DARKTRACE LOGO -->
+
+<!-- HERO / INTRO -->
+<section class="hero">
+    <h1>Welcome to the Dark Mysteries of the Internet</h1>
+    <p>Explore the unknown, from the hidden puzzles of Cicada 3301 to the deepest corners of the dark web.</p>
+</section>
+
+<!-- FEATURED MYSTERIES -->
+<section>
+    <h2 class="section-title">Featured Mysteries</h2>
+    <div class="grid">
+        <!-- Cicada -->
+        <a href="cicada.html" class="card">
+            <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72" alt="Cicada 3301">
+            <h3>🕵️ Cicada 3301</h3>
+            <p>A mysterious puzzle that appeared in 2012, challenging the world's most intelligent minds with cryptography, hidden clues, and real-world mysteries.</p>
+        </a>
+
+        <!-- Mariana -->
+        <a href="mariana.html" class="card">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="Mariana's Web">
+            <h3>🌊 Mariana's Web</h3>
+            <p>The rumored deepest layer of the internet, where legends claim secret knowledge and hidden databases exist far beyond the dark web.</p>
+        </a>
+
+        <!-- Hidden Wiki -->
+        <a href="wiki.html" class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Hidden Wiki">
+            <h3>🔐 Hidden Wiki</h3>
+            <p>An infamous directory of dark web links, representing both the freedom and dangers of the internet’s hidden networks.</p>
+        </a>
+    </div>
+</section>
+<section>
+    <h2 class="section-title">Did You Know?</h2>
+    <div class="grid">
+        <!-- Real-World Clues -->
+        <a href="pic1.html" class="card">
+            <h3>💡 Real-World Clues</h3>
+            <p>Cicada 3301 placed posters with QR codes across the globe, in cities like Paris, Tokyo, and New York.</p>
+        </a>
+
+        <!-- Quantum Myths -->
+        <a href="pic2.html" class="card">
+            <h3>💻 Quantum Myths</h3>
+            <p>Some legends claim Mariana’s Web is only accessible using AI or quantum computing.</p>
+        </a>
+
+        <!-- Hidden Dangers -->
+        <a href="pic3.html" class="card">
+            <h3>⚠️ Hidden Dangers</h3>
+            <p>The Hidden Wiki contains links that range from harmless to illegal, and users must tread carefully.</p>
+        </a>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    &copy; 2026 Dark Mysteries of the Internet | All rights reserved
+</footer>
+
+</body>
+</html>
